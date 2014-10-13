@@ -2,13 +2,13 @@ Stacklets are a way of creating small coroutines in pixie. These coroutines act 
 
 Create a stackless with `create-stacklet`:
 
-   (let [s (create-stacklet (fn [h]
+    (let [s (create-stacklet (fn [h]
                               (h 1)
                               (h 2)
                               (h 3)))]
-     (print (s 0))
-     (print (s 1))
-     (print (s 2)))
+      (print (s 0))
+      (print (s 1))
+      (print (s 2)))
 
    
 
