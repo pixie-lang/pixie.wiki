@@ -12,7 +12,7 @@ Create a stackless with `create-stacklet`:
 
    
 
-This is an example of a simple generator stacklet. The function handed to `create-stacklet` receives a stacket of the caller. The return value of `create-stacklet` is a handle to the stacklet created. Calling `s` jumps into the body of the function. Inside the function, calling `h` jumps back out and prints `1`. This continues on until all the values have printed. Currently, if a call is made after a stacklet has finished, a segmentation fault will occur. Once we get proper error handling an exception will be raised in the caller to the stacklet. 
+This is an example of a simple generator stacklet. The function handed to `create-stacklet` receives a stacklet of the caller. The return value of `create-stacklet` is a handle to the stacklet created. Calling `s` jumps into the body of the function. Inside the function, calling `h` jumps back out and prints `1`. This continues on until all the values have printed. Currently, if a call is made after a stacklet has finished, a segmentation fault will occur. Once we get proper error handling an exception will be raised in the caller to the stacklet. 
 
 As an example, stacklets can be used for inverting a transudcer into a lazy-seq:
 
