@@ -11,6 +11,5 @@ mkdir ~/bin
 cd ~/bin
 ln -s ~/projects/pixie-lang/pixie/pixie-vm pxi
 export PATH=$PATH:~/bin
-bash
 pxi
 ```
