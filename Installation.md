@@ -1,4 +1,4 @@
-An example for Arch Linux users:
+## An example for Arch Linux users
 ```
 pacman -S libuv libffi python2
 mkdir ~/projects/pixie-lang
@@ -13,3 +13,17 @@ ln -s ~/projects/pixie-lang/pixie/pixie-vm pxi
 export PATH=$PATH:~/bin
 pxi
 ```
+
+## On FreeBSD 10.1
+
+1. Install the required packages via
+
+           pkg install libuv libffi gmake readline python
+
+2. Clone the repository
+3. And run the following commands inside of it:
+
+           ./checkout-externals
+           ./make-with-jit
+
+4. This creates an executable named ```pixie-vm```
