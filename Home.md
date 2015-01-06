@@ -1,5 +1,2 @@
-## Features
-* [[Stacklets]]
-
 ## Resources
 * [[Installation]]
