@@ -5,7 +5,6 @@ mkdir ~/projects/pixie-lang
 cd ~/projects/pixie-lang
 git clone <github url>
 cd pixie
-./checkout-externals
 PYTHON="/usr/bin/python2" make build_with_jit
 mkdir ~/bin
 cd ~/bin
@@ -23,7 +22,6 @@ pxi
 2. Clone the repository
 3. And run the following commands inside of it:
 
-           ./checkout-externals
-           ./make-with-jit
+           make build_with_jit
 
 4. This creates an executable named ```pixie-vm```
