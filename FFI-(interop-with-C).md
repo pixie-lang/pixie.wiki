@@ -23,7 +23,7 @@ Here is a basic example of how to use ffi-infer:
 
 ```clojure
 (ns my-sdl-example
-  (require pixie.ffi-infer :refer all))
+  (require pixie.ffi-infer :refer :all))
 
 (with-config {:library "SDL"
               :cxx-flags ["`sdl2-config --cflags --libs`"]
