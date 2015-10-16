@@ -13,6 +13,13 @@ export PATH=$PATH:~/bin
 pxi
 ```
 
+## On Debian
+
+### Debian Testing
+
+Before running the build/install commands given in the README, make sure you've installed the following packages: libffi-dev libedit-dev libuv1-dev libboost-all-dev .
+
+
 ## On FreeBSD 10.1
 
 1. Install the required packages via
