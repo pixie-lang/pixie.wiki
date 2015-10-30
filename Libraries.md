@@ -7,7 +7,7 @@ A list of libraries available in Pixie. If you write one, please add it to the l
 - [sparkles](https://github.com/justinj/sparkles): Terminal text colouring.
 - [wiringPixie](https://github.com/stuarth/wiringPixie): Control a RaspberryPI's GPIO with Pixie
 - [dependency](https://github.com/mpenet/dependency): A data structure for representing dependency graphs in Pixie
-- [component](https://github.com/mpenet/component): A direct port of clojure component.Managed lifecycle of stateful objects in Pixie 
+- [component](https://github.com/mpenet/component): A direct port of clojure component. Managed lifecycle of stateful objects in Pixie 
 
 ## Tips
 
