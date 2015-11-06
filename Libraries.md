@@ -9,6 +9,7 @@ A list of libraries available in Pixie. If you write one, please add it to the l
 - [dependency](https://github.com/mpenet/dependency): A data structure for representing dependency graphs in Pixie
 - [component](https://github.com/mpenet/component): A direct port of clojure component. Managed lifecycle of stateful objects in Pixie 
 - [tape](https://github.com/mpenet/tape): A small component based logging library (wip)
+- [aeon] (https://github.com/mpenet/aeon): Tiny experimental datetime lib for Pixie (via C ffi) 
 
 ## Tips
 
