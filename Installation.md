@@ -17,7 +17,7 @@ pxi
 
 ### Debian Testing
 
-Before running the build/install commands given in the README, make sure you have some basic development tools, often obtained via `apt-get install build-essential`. Also make sure you have `curl` and the following prerequisites: libffi-dev libedit-dev libuv1-dev libboost-all-dev .
+Before running the build/install commands given in the README, make sure you have some basic development tools, often obtained via `apt-get install build-essential`. Also make sure you have curl, as well as the following prerequisites: libffi-dev libedit-dev libuv1-dev libboost-all-dev .
 
 
 ## On FreeBSD 10.1
