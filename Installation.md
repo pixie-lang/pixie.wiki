@@ -35,3 +35,10 @@ libffi-dev libedit-dev libuv1-dev libboost-all-dev
            make build_with_jit
 
 4. This creates an executable named ```pixie-vm```
+
+## On OS X via Homebrew
+
+```#!bash
+brew install libuv libffi boost
+make build_with_jit
+```
