@@ -1,6 +1,6 @@
 ## An example for Arch Linux users
 ```
-pacman -S libuv libffi python2
+pacman -S --asdeps libuv libffi python2 boost
 mkdir ~/projects/pixie-lang
 cd ~/projects/pixie-lang
 git clone <github url>
