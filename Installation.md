@@ -38,7 +38,24 @@ libffi-dev libedit-dev libuv1-dev libboost-all-dev
 
 ## On OS X via Homebrew
 
-```#!bash
-brew install libuv libffi boost
-make build_with_jit
-```
+1. Install Xcode
+2. Install the Xcode command line tools (this allows /usr/local to be included in the path)
+
+        xcode-select --install
+        
+3. Install Homebrew: 
+
+        /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+        
+4. Install the build dependencies
+
+        brew install libuv libffi boost
+        
+5. Build pixie
+
+        make build_with_jit
+        
+6. Add pixie to path
+
+        ln -s $(pwd)/pixie-vm /usr/local/bin/pixie
+        
