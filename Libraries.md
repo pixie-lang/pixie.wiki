@@ -11,6 +11,7 @@ A list of libraries available in Pixie. If you write one, please add it to the l
 - [tape](https://github.com/qbits/tape): A small component based logging library
 - [aeon] (https://github.com/qbits/aeon): Tiny experimental datetime lib for Pixie (via C ffi) 
 - [benco] (https://github.com/qbits/benco): Simple bencode codec 
+- [bewitch] (https://github.com/brycecovert/bewitch): curses for pixies
 
 
 ## Tips
