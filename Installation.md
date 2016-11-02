@@ -50,12 +50,17 @@ libffi-dev libedit-dev libuv1-dev libboost-all-dev
 4. Install the build dependencies
 
         brew install libuv libffi boost
-        
-5. Build pixie
+
+5. After the installation, remember to set the `PKG_CONFIG_PATH` and `CPATH` accordingly. For example (please note version numbers will be different in your system):
+
+        export PKG_CONFIG_PATH=/usr/local/Cellar/libffi/3.0.13/lib/pkgconfig/:/usr/local/Cellar/libuv/1.10.0/lib/pkgconfig/
+        export CPATH=/usr/local/Cellar/boost/1.62.0/include/
+
+6. Build pixie
 
         make build_with_jit
         
-6. Add pixie to path
+7. Add pixie to path
 
         ln -s $(pwd)/pixie-vm /usr/local/bin/pixie
         
