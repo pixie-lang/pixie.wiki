@@ -9,9 +9,9 @@ A list of libraries available in Pixie. If you write one, please add it to the l
 - [dependency](https://github.com/qbits/dependency): A data structure for representing dependency graphs in Pixie
 - [component](https://github.com/qbits/component): A direct port of clojure component. Managed lifecycle of stateful objects in Pixie 
 - [tape](https://github.com/qbits/tape): A small component based logging library
-- [aeon] (https://github.com/qbits/aeon): Tiny experimental datetime lib for Pixie (via C ffi) 
-- [benco] (https://github.com/qbits/benco): Simple bencode codec 
-- [bewitch] (https://github.com/brycecovert/bewitch): curses for pixies
+- [aeon](https://github.com/qbits/aeon): Tiny experimental datetime lib for Pixie (via C ffi) 
+- [benco](https://github.com/qbits/benco): Simple bencode codec 
+- [bewitch](https://github.com/brycecovert/bewitch): curses for pixies
 
 
 ## Tips
